@@ -218,7 +218,7 @@ jobs:
           path: release
       # Les postes lisent releases/latest/download/latest.json de ce dépôt.
       - name: Release (mise à jour automatique)
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           name: Socket Chat ${{ github.ref_name }}
           body_path: release/notes.md
