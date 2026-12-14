@@ -46,8 +46,8 @@ dependencies:
   cryptography: ^2.9.0
   flutter_secure_storage: ^11.2.0
   image_picker: ^1.2.4
+  flutter_webrtc: ^1.7.0
   image: ^4.13.1
-  flutter_webrtc: ^1.6.3
 
 dev_dependencies:
   flutter_test:
